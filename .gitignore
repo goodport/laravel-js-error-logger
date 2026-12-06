@@ -9,3 +9,7 @@
 /.kilo/
 /.gigacode/
 .DS_Store
+/kilo.json
+/.agents/
+/.opencode/
+/opencode.json
